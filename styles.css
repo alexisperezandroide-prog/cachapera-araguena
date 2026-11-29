@@ -1,0 +1,366 @@
+:root {
+  --amarillo-maiz: #F59E0B;
+  --amarillo-oscuro: #D97706;
+  --verde-whatsapp: #10B981;
+  --verde-oscuro: #047857;
+  --carbon: #1C1917;
+  --texto: #292524;
+  --gris-texto: #57534E;
+  --crema-fondo: #FFFBEB;
+  --blanco: #FFFFFF;
+  --borde: #E7E5E4;
+  --radio: 12px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: var(--texto);
+  background-color: var(--blanco);
+  line-height: 1.5;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.contenedor {
+  width: 90%;
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+/* ================= NAVBAR FLOTANTE ================= */
+.navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 1.2rem 0;
+  z-index: 10;
+}
+
+.nav-contenido {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--blanco);
+  text-decoration: none;
+}
+
+.logo span {
+  color: var(--amarillo-maiz);
+}
+
+.nav-enlaces {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.nav-enlaces a:not(.btn) {
+  color: var(--blanco);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* ================= BOTONES ================= */
+.btn {
+  display: inline-block;
+  padding: 0.7rem 1.4rem;
+  border-radius: 8px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn-amarillo {
+  background-color: var(--amarillo-maiz);
+  color: var(--carbon);
+}
+
+.btn-amarillo:hover {
+  background-color: var(--amarillo-oscuro);
+  color: var(--blanco);
+  transform: translateY(-2px);
+}
+
+.btn-verde {
+  background-color: var(--verde-whatsapp);
+  color: var(--blanco);
+}
+
+.btn-verde:hover {
+  background-color: var(--verde-oscuro);
+  transform: translateY(-2px);
+}
+
+.btn-grande {
+  padding: 0.9rem 1.8rem;
+  font-size: 1.05rem;
+}
+
+/* ================= HERO CON FOTO OSCURECIDA ================= */
+.hero {
+  background: linear-gradient(rgba(58, 52, 48, 0.78), rgba(88, 75, 66, 0.88)),
+              url('img/fondo.webp');
+  background-size: cover;
+  background-position: center;
+  background-color: var(--carbon);
+  color: var(--blanco);
+  padding: 8rem 0 5.5rem 0;
+  text-align: center;
+}
+
+.insignia {
+  display: inline-block;
+  background-color: rgba(245, 158, 11, 0.2);
+  color: var(--amarillo-maiz);
+  border: 1px solid var(--amarillo-maiz);
+  padding: 0.3rem 0.9rem;
+  border-radius: 99px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 4.5vw, 3.2rem);
+  font-weight: 800;
+  line-height: 1.15;
+  max-width: 800px;
+  margin: 0 auto 1.2rem auto;
+}
+
+.hero p {
+  font-size: 1.15rem;
+  color: #E7E5E4;
+  max-width: 650px;
+  margin: 0 auto 2rem auto;
+}
+
+.hero-botones {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* ================= MENÚ EN CUADRÍCULA ================= */
+.menu-seccion {
+  padding: 5rem 0;
+  background-color: var(--crema-fondo);
+}
+
+.titulo-seccion {
+  text-align: center;
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
+
+.subtitulo-seccion {
+  text-align: center;
+  color: var(--gris-texto);
+  margin-bottom: 3rem;
+}
+
+.grid-menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.75rem;
+}
+
+.titulo-sopas {
+  margin-top: 4rem;
+  margin-bottom: 2rem;
+}
+
+.grid-sopas {
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.titulo-bebidas {
+  margin-top: 4rem;
+  margin-bottom: 2rem;
+}
+
+.grid-bebidas {
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.tarjeta-plato {
+  background-color: var(--blanco);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+}
+
+.plato-img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  background-color: #F5F5F4;
+  overflow: hidden;
+}
+
+.plato-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.placeholder-img {
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  color: var(--gris-texto);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.plato-info {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.plato-cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.plato-cabecera h3 {
+  font-size: 1.15rem;
+  font-weight: 800;
+}
+
+.precio {
+  background-color: #FEF3C7;
+  color: #B45309;
+  font-weight: 800;
+  padding: 0.2rem 0.6rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  white-space: nowrap;
+}
+
+.plato-info p {
+  color: #3f3b37;
+  font-weight: 500;
+  font-size: 0.95rem;
+  margin-bottom: 1.25rem;
+  flex-grow: 1;
+}
+
+.btn-pedir {
+  display: block;
+  text-align: center;
+  background-color: var(--verde-whatsapp);
+  color: var(--blanco);
+  text-decoration: none;
+  font-weight: 700;
+  padding: 0.65rem;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+}
+
+.btn-pedir:hover {
+  background-color: var(--verde-oscuro);
+}
+
+/* ================= INFO LOCAL Y FOOTER ================= */
+.info-local {
+  padding: 3.5rem 0;
+  background-color: var(--blanco);
+  border-top: 1px solid var(--borde);
+}
+
+.grid-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  text-align: center;
+}
+
+.caja-info {
+  padding: 1.5rem;
+  background-color: var(--crema-fondo);
+  border-radius: var(--radio);
+}
+
+.caja-info h3 {
+  margin-bottom: 0.4rem;
+  font-size: 1.1rem;
+}
+
+.caja-info p {
+  color: var(--gris-texto);
+  font-size: 0.95rem;
+}
+
+.footer {
+  background-color: var(--carbon);
+  color: #A8A29E;
+  text-align: center;
+  padding: 1.75rem 0;
+  font-size: 0.9rem;
+}
+
+/* ================= SOPAS Y BEBIDAS LADO A LADO ================= */
+.grid-dos-columnas-menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2.5rem;
+  max-width: 780px;
+  margin: 4.5rem auto 0 auto;
+}
+
+.columna-extra {
+  display: flex;
+  flex-direction: column;
+}
+
+.columna-extra .titulo-seccion {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+.columna-extra .tarjeta-plato {
+  flex-grow: 1;
+}
+
+@media (max-width: 768px) {
+  .nav-enlaces a:not(.btn) {
+    display: none;
+  }
+  .logo {
+    font-size: 1.05rem;
+  }
+  .hero {
+    padding-top: 6.5rem;
+  }
+}
+
