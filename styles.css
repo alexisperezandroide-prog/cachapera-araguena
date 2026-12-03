@@ -329,22 +329,24 @@ img {
   font-size: 0.9rem;
 }
 
-.aviso-demo {
-  margin-top: 0.75rem;
-  padding-top: 0.75rem;
-  border-top: 1px solid rgba(255, 255, 255, 0.15);
-  font-size: 0.85rem;
-  opacity: 0.9;
-  max-width: 720px;
-  margin-left: auto;
-  margin-right: auto;
+*.aviso-demo {
+ margin-top: 0.75rem;
+ padding-top: 0.75rem;
+ border-top: 1px solid rgba(255, 255, 255, 0.15);
+ font-size: 0.85rem;
+ opacity: 0.9;
+ max-width: 720px;
+ margin-left: auto;
+ margin-right: auto;
 }
 
-.aviso-demo a {
-  color: #FBBF24; /* Dorado suave que resalta bien sobre fondos oscuros */
-  font-weight: 700;
-  text-decoration: underline;
+
+*.aviso-demo a {
+ color: #FBBF24; /* Dorado suave que resalta bien sobre fondos oscuros */
+ font-weight: 700;
+ text-decoration: underline;
 }
+
 /* ================= SOPAS Y BEBIDAS LADO A LADO ================= */
 .grid-dos-columnas-menu {
   display: grid;
