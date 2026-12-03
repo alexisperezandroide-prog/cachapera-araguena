@@ -114,7 +114,7 @@ img {
 
 /* ================= HERO CON FOTO OSCURECIDA ================= */
 .hero {
-  background: linear-gradient(rgba(58, 52, 48, 0.78), rgba(88, 75, 66, 0.88)),
+  background: linear-gradient(rgba(73, 73, 73, 0.74), rgba(88, 75, 66, 0.16)),
               url('img/fondo.webp');
   background-size: cover;
   background-position: center;
@@ -323,12 +323,28 @@ img {
 
 .footer {
   background-color: var(--carbon);
-  color: #A8A29E;
+  color: #ffffff;
   text-align: center;
   padding: 1.75rem 0;
   font-size: 0.9rem;
 }
 
+.aviso-demo {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  font-size: 0.85rem;
+  opacity: 0.9;
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.aviso-demo a {
+  color: #FBBF24; /* Dorado suave que resalta bien sobre fondos oscuros */
+  font-weight: 700;
+  text-decoration: underline;
+}
 /* ================= SOPAS Y BEBIDAS LADO A LADO ================= */
 .grid-dos-columnas-menu {
   display: grid;
@@ -363,4 +379,6 @@ img {
     padding-top: 6.5rem;
   }
 }
+
+
 
